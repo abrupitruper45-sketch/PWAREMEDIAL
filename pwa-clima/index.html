@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adopta un Amigo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <h1>Adopta un Amigo 🐾</h1>
+    <p>¡Encuentra tu compañero ideal hoy!</p>
+  </header>
+
+  <section class="controls">
+    <div class="filters">
+      <label for="type">Filtrar por tipo:</label>
+      <select id="type">
+        <option value="all">Todos</option>
+        <option value="Perro">Perros</option>
+        <option value="Gato">Gatos</option>
+      </select>
+    </div>
+
+    <div class="buttons">
+      <button id="show-favorites">❤️ Mis Favoritos</button>
+      <button id="show-all" style="display:none;">🔙 Volver</button>
+    </div>
+  </section>
+
+  <main id="animal-list"></main>
+
+  <!-- Modal de detalles -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="close-modal" class="close">&times;</span>
+      <img id="modal-img" src="" alt="">
+      <div class="modal-info">
+        <h2 id="modal-name"></h2>
+        <p id="modal-type"></p>
+        <p id="modal-age"></p>
+        <p id="modal-region"></p>
+        <p id="modal-contact"></p>
+        <button id="favorite-btn">❤️ Marcar como favorito</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Powered by Huachitos.cl</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
